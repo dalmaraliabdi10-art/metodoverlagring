@@ -1,7 +1,7 @@
 class Program
 {
     static void Main()
-    {
+    { // Huvudmetoden
         Console.WriteLine(FormatName("Dalmar", "Ali")); // Anropar metoden med två parametrar
         Console.WriteLine(FormatName("Yusuf", "Ali", "Abukar")); // Anropar metoden med tre parametrar
         Console.WriteLine(FormatName("Anna", "Svensson", true)); // Anropar metoden med två parametrar och en bool
